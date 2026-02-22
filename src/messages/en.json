@@ -1,0 +1,150 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "shop": "Shop",
+    "contact": "Contact Us",
+    "blog": "Blog",
+    "storeList": "Store List",
+    "arabic": "العربية",
+    "english": "English",
+    "categories": "All Categories",
+    "products": "Products"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register"
+  },
+  "hero": {
+    "shopping": "Shopping With Oraimo",
+    "deals": "Shop great deals with Oraimo BoostPro, Smart Watch, AirBuds and more.",
+    "shopNow": "Shop Now",
+    "headphones": "Professional Headphones",
+    "buyNow": "Buy Now",
+    "days": "Days",
+    "hr": "Hr",
+    "min": "Min",
+    "sc": "Sc"
+  },
+  "promo": {
+    "title": "New Therapy Botanical Collection",
+    "description": "latest collection from therapy botanical products designed to enhance your well-being.",
+    "cameras": "Instant Cameras",
+    "photo": "Get photo paper as a gift",
+    "details": "View Details"
+  },
+  "categories": {
+    "popular": "Popular Categories"
+  },
+  "support": {
+    "title": "24 Support Whatsapp"
+  },
+  "seo": {
+    "title": "Oraimo Store - Shop Tech Products Online",
+    "description": "Shop the latest tech products, headphones, smartwatches and accessories at Oraimo Store. Free shipping on orders over EGP 800."
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
+    "letsTalk": "Let's Talk!",
+    "getInTouch": "Get in touch with us using the enquiry form or contact details below.",
+    "form": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Comment or Message",
+      "submit": "Submit",
+      "firstNamePlaceholder": "Enter your first name",
+      "lastNamePlaceholder": "Enter your last name",
+      "emailPlaceholder": "Enter your email",
+      "phonePlaceholder": "Enter your phone number",
+      "subjectPlaceholder": "What is this regarding?",
+      "messagePlaceholder": "Tell us more about your inquiry..."
+    },
+    "info": {
+      "quickContact": "Quick Contact",
+      "chatNow": "Chat Now",
+      "ourLocation": "Our Location",
+      "followUs": "Follow us",
+      "address": " El Tayaran St, El-Tawfik, Nasr City, Cairo Governorate ",
+      "phone": "01068464444",
+      "email": "info@dukanabdelaziz.com",
+      "hours": {
+        "title": "Business Hours",
+        "weekdays": "All Days: 9:00 AM - 10:00 PM"
+      }
+    }
+  },
+  "Products": {
+    "categories": "All Categories",
+    "ourProducts": "Our Products",
+    "addToCart": "Add To Cart",
+    "outOfStock": "OUT"
+  },
+  "register": {
+    "title": "Create Your Account",
+    "subtitle": "Join our community today",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email address",
+    "password": "Password",
+    "role": "Account Type",
+    "customer": "Customer",
+    "customer_desc": "Shop on our platform",
+    "vendor": "Vendor",
+    "vendor_desc": "Sell your products",
+    "vendorInfo": "Vendor Information",
+    "vendorInfoDesc": "Please provide your business details to set up your vendor account",
+    "shopName": "Shop Name",
+    "phoneNumber": "Phone Number",
+    "shopUrl": "Shop URL",
+    "companyName": "Company Name",
+    "companyId": "Company ID/EUID",
+    "vatTaxId": "VAT / TAX ID",
+    "bankName": "Bank Name",
+    "accountIban": "Account / IBAN",
+    "submit": "Sign Up",
+    "haveAccount": "Already have an account?",
+    "signIn": "Sign In",
+    "ecomRecord": "Ecommerce Record",
+    "address": "Address"
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to your account",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "submit": "Sign in",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create one",
+    "customer": "Customer",
+    "vendor": "Vendor",
+    "role": "Account Type"
+  },
+  "NotFound": {
+    "title": "Page Not Found",
+    "message": "The page you are looking for does not exist.",
+    "goHome": "Go to Home"
+  },
+  "Category": {
+    "shopBy": "Shop by:",
+    "sortBy": "Sort by:",
+    "featured": "Featured Options",
+    "priceLow": "Price: Low to High",
+    "priceHigh": "Price: High to Low",
+    "newest": "Newest",
+    "popular": "Most Popular"
+  },
+  "Navbar": {
+    "home": "Home",
+    "electronics": "Electronics",
+    "appliances": "Appliances",
+    "kitchen": "Kitchen",
+    "tvs": "TVs",
+    "offers": "Offers",
+    "contact": "Contact"
+  }
+}
